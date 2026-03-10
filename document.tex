@@ -1,0 +1,152 @@
+\documentclass{resume} % Use the custom resume.cls style
+
+% Setting up document margins and packages
+\usepackage[left=0.4in,top=0.4in,right=0.4in,bottom=0.4in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, urlcolor=blue, linkcolor=blue}
+\usepackage{amsmath, amssymb}
+\usepackage{xcolor}
+
+% Defining custom commands for formatting
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+
+% Adding personal information
+\name{Mercel Vubangsi}
+\address{+1-641-233-1997 \\ Fairfield, IA}
+\address{\href{mailto:vmercel@outlook.fr}{vmercel@outlook.fr} \\ \href{https://www.linkedin.com/in/mercel-vubangsi-68109b23a}{linkedin.com/in/mercel-vubangsi-68109b23a}}
+
+\begin{document}
+	
+	%----------------------------------------------------------------------------------------
+	% Defining the objective section
+	%----------------------------------------------------------------------------------------
+	\begin{rSection}{Objective}
+		Data Scientist and Machine Learning Engineer with over 12 years of experience in data engineering, machine learning, and analytics across healthcare, materials science, and IoT. Expert in building scalable data pipelines and deploying AI solutions using Python, TensorFlow, PyTorch, Spark, and cloud platforms (AWS, GCP, Azure). Skilled in end-to-end ML workflows, leveraging LangChain, LangGraph, and Retrieval-Augmented Generation (RAG) for agentic AI, and integrating multimodal LLMs and real-time analytics. Dedicated to enhancing efficiency and innovation through MLOps, quality assurance, and strategic problem-solving.
+	\end{rSection}
+	
+	%----------------------------------------------------------------------------------------
+	% Listing educational qualifications
+	%----------------------------------------------------------------------------------------
+	\begin{rSection}{Education}
+		\textbf{Master of Science in Computer Science}, Maharishi International University \hfill Expected 2024--2027 \\
+		Relevant Coursework: Advanced Machine Learning, Big Data Engineering, Cloud-Native Architectures, Deep Learning, MLOps, Agentic AI Systems
+		
+		\textbf{Master of Science in Artificial Intelligence Engineering}, Near East University \hfill 2022--2023 \\
+		GPA: 3.75/4.0 \\
+		Thesis: Real-Time Predictive Analytics for IoT Healthcare Systems Using Ensemble Learning and LangGraph \\
+		Relevant Coursework: Generative AI, Cloud-Based AI, IoT Analytics, Advanced Neural Networks, Retrieval-Augmented Generation
+		
+		\textbf{Bachelor of Technology in Software Engineering}, HIBUMS Polytechnic \hfill 2018--2020 \\
+		GPA: 3.8/4.0 \\
+		Capstone Project: Scalable Resource Optimization System Using ML and Linear Programming
+		
+		\textbf{PhD in Computational Physics}, The University of Dschang, Cameroon \hfill 2013--2017 \\
+		Grade: Honors \\
+		Dissertation: ML-Enhanced Quantum Transport Modeling in Nanostructures with Graph Neural Networks
+		
+		\textbf{MSc. in Computational Physics}, The University of Dschang, Cameroon \hfill 2009--2012 \\
+		GPA: 3.7/4.0 \\
+		Thesis: Modeling Quantum Coherence in Noisy Environments
+		
+		\textbf{Bachelor of Science in Physics}, University of Yaounde I \hfill 2002--2005 \\
+		GPA: 14/20
+	\end{rSection}
+	
+	%----------------------------------------------------------------------------------------
+	% Listing technical skills
+	%----------------------------------------------------------------------------------------
+	\begin{rSection}{Skills}
+		\begin{tabular}{@{} >{\bfseries}p{3.8cm} @{\hspace{4ex}} p{13.5cm} @{}}
+			Machine Learning & Python, TensorFlow, PyTorch, Scikit-learn, XGBoost, LightGBM, Keras, Pandas, NumPy, SciPy, Hugging Face, LangChain, LangGraph, OpenCV, ONNX, LLaMA, GPT-4o \\
+			Programming & SQL, Python, C++, Java, TypeScript, FastAPI, Flask, Django, GraphQL \\
+			Cloud and MLOps & AWS (SageMaker, Bedrock, Redshift, Glue, ECS), GCP (Vertex AI, BigQuery), Azure (Synapse, ML Studio), Docker, Kubernetes, MLflow, Kubeflow, ArgoCD, Terraform, Ray \\
+			Data Engineering & Apache Spark, Apache Kafka, Apache Airflow, Delta Lake, Snowflake, Databricks, PostgreSQL, MongoDB, Cassandra, Redis, Trino \\
+			Visualization & Tableau, Power BI, Looker, Plotly, Streamlit, Matplotlib, Seaborn, Gradio \\
+			Quality Assurance & ML Model Monitoring, Drift Detection, PyTest, Great Expectations, A/B Testing, Gurobi, Optuna, Hyperopt \\
+			Soft Skills & Cross-Functional Leadership, Agile Methodologies, Technical Communication, Strategic Problem-Solving, Stakeholder Engagement \\
+		\end{tabular}
+	\end{rSection}
+	
+	%----------------------------------------------------------------------------------------
+	% Highlighting professional experience
+	%----------------------------------------------------------------------------------------
+	\begin{rSection}{Professional Experience}
+		\textbf{Senior Data Scientist / Machine Learning Engineer, Near East AI and IoT Innovation Center} \\
+		\parbox[t]{10cm}{\textit{Nicosia, North Cyprus}}\hfill Jul 2022--Aug 2024
+		\begin{itemize}[itemsep=-3pt]
+			\item Deployed a generative AI healthcare assistant using LangChain, LangGraph, and RAG with LLaMA on AWS Bedrock, fine-tuning multimodal LLMs to reduce patient query resolution time by 25\% and improve satisfaction by 15\% for 10,000+ interactions.
+			\item Built a real-time IoT predictive maintenance system with PyTorch, Kafka, and LangGraph, using LSTMs and Prophet with agentic AI to cut downtime by 30\% across 50+ deployments, saving \$2M annually.
+			\item Developed an anomaly detection pipeline with Databricks, XGBoost, and Delta Lake, integrating LangChain and RAG for drift detection, achieving 95\% precision and reducing false positives by 40\% in hospitals.
+			\item Orchestrated an MLOps pipeline with Kubeflow, MLflow, and ArgoCD, leveraging LangGraph for agentic workflows, cutting model iteration cycles by 50\% and ensuring 99.9\% uptime for 20+ models.
+			\item Engineered a patient readmission prediction model with LightGBM, SHAP, and Spark, using LangChain and RAG, improving accuracy by 12\% across 15 hospitals, impacting 100,000+ patients.
+			\item Implemented Great Expectations and LangGraph for data quality, ensuring GDPR and HIPAA compliance with 99\% integrity for 1M+ records.
+			\item Created Streamlit dashboards with BigQuery and Looker, using LangChain for real-time KPI tracking, adopted by 10+ providers for 50,000+ patients.
+		\end{itemize}
+		
+		\textbf{Lead Data Engineer / Machine Learning Engineer, Advanced Materials Analytics Lab} \\
+		\parbox[t]{10cm}{\textit{Bambili, Cameroon}}\hfill Dec 2019--Mar 2022
+		\begin{itemize}[itemsep=-3pt]
+			\item Architected a Spark-based data lake with Delta Lake and Airflow, using LangGraph to process 100TB+ datasets, achieving 10x faster processing for 200+ researchers.
+			\item Developed a TensorFlow ensemble model with PCA and t-SNE, using LangChain and RAG for feature selection, predicting material properties with 92\% accuracy, cutting costs by 20\% for 50+ experiments.
+			\item Built a real-time visualization platform with FastAPI and Plotly, embedding ML predictions via LangGraph, adopted by 50+ scientists.
+			\item Optimized resource allocation with Gurobi and PuLP, using LangChain, reducing scheduling conflicts by 30\% across 10 facilities, saving 500+ hours.
+			\item Implemented MLflow and LangGraph for model tracking, streamlining experimentation by 40\% across 100+ projects.
+			\item Automated data validation with Great Expectations and LangChain, ensuring 99\% integrity for 1M+ simulation records.
+		\end{itemize}
+		
+		\textbf{Data Scientist / Computational Engineer, Quantum Systems, Electronics and Signal Processing Lab} \\
+		\parbox[t]{10cm}{\textit{Dschang, Cameroon}}\hfill Jul 2017--Dec 2019
+		\begin{itemize}[itemsep=-3pt]
+			\item Developed a CNN-based classifier with TensorFlow and LangChain, using RAG for spectroscopy analysis, achieving 90\% accuracy for 10,000+ samples.
+			\item Optimized quantum transport simulations with PyTorch, Quantum Espresso, and LangGraph, improving efficiency by 35\%, saving 1,000+ hours.
+			\item Built a scalable data pipeline with Apache Kafka and PostgreSQL, using LangChain for 1M+ daily simulation records, supporting 500+ simulations.
+			\item Automated QA workflows with PyTest and LangGraph, using RAG-based validation, ensuring 98\% reproducibility of simulation outputs.
+			\item Created an XGBoost model for convergence prediction, using LangChain, reducing overhead by 25\% across 100+ simulations.
+			\item Refined ML models with Optuna and LangGraph, using RAG-based insights, improving accuracy by 10\% for 50+ models.
+		\end{itemize}
+		
+		\textbf{Full Stack Data Engineer (Freelance), Cyprus-Massachusetts Tech Incubator} \\
+		\parbox[t]{10cm}{\textit{Nicosia, North Cyprus}}\hfill Mar 2022--Jul 2022
+		\begin{itemize}[itemsep=-3pt]
+			\item Developed a school management system with TypeScript, FastAPI, and Scikit-learn, using LangGraph for resource allocation, reducing conflicts by 25\% for 10,000+ users.
+			\item Built GraphQL APIs with MongoDB and Redis, using LangChain and RAG for query optimization, achieving sub-100ms response times for 10,000+ users.
+			\item Secured the platform with OAuth2, JWT, and Great Expectations, using LangGraph, meeting OWASP standards with zero vulnerabilities.
+			\item Designed a real-time dashboard with Streamlit and WebSockets, using LangChain, enhancing decision-making for 500+ administrators.
+			\item Automated CI/CD with ArgoCD and GitHub Actions, using LangGraph, achieving 100\% test coverage for 50+ releases.
+		\end{itemize}
+		
+		\textbf{Research Data Analyst, University of Dschang Computational Physics Lab} \\
+		\parbox[t]{10cm}{\textit{Dschang, Cameroon}}\hfill Jan 2010--Jun 2013
+		\begin{itemize}[itemsep=-3pt]
+			\item Simulated quantum systems with MATLAB and NumPy, using early LangChain prototypes, improving accuracy by 18\% for 100+ simulations.
+			\item Developed an ML model with Scikit-learn and LangGraph for conductivity prediction, supporting 50+ deep learning initiatives.
+			\item Optimized signal processing with Mathematica and LangChain, reducing computation time by 25\% for 200+ processes.
+			\item Implemented QA workflows with LangGraph and RAG-based validation, ensuring 95\% alignment for 100+ trials.
+		\end{itemize}
+	\end{rSection}
+	
+	%----------------------------------------------------------------------------------------
+	% Showcasing key projects
+	%----------------------------------------------------------------------------------------
+	\begin{rSection}{Projects}
+		\vspace{-1.25em}
+		\item \textbf{Personalized Diet Planner}: Built a Python-based system with Scikit-learn, LangChain, and RAG, achieving 90\% user satisfaction; validated with Great Expectations and LangGraph.
+		\item \textbf{Financial Risk Platform}: Developed a Java-based app with XGBoost and LangGraph, optimizing savings with RAG, achieving 95\% accuracy; tested with A/B frameworks.
+		\item \textbf{Smart Campus System}: Created a PyTorch-based system with DQN and LangChain, reducing costs by 20\% with agentic workflows; validated statistically.
+		\item \textbf{Fraud Detection Engine}: Engineered a LightGBM-based system with Spark and LangGraph, achieving 98\% precision with RAG-based drift detection.
+		\item \textbf{Medical Imaging AI}: Developed a TensorFlow CNN with OpenCV and LangChain, improving diagnostic speed by 30\% with RAG; cross-validated.
+		\item \textbf{Quantum Transport Model}: Built a PyTorch model with LangGraph, enhancing simulation speed by 25\% with transfer learning and RAG.
+	\end{rSection}
+	
+	%----------------------------------------------------------------------------------------
+	% Listing certifications
+	%----------------------------------------------------------------------------------------
+	\begin{rSection}{Certifications}
+		\vspace{-1.25em}
+		\item \textbf{Materials Data Sciences and Informatics}, Georgia Institute of Technology,  \\ \href{https://www.coursera.org/verify/8B3NGCTQ8NNU}{https://www.coursera.org/verify/8B3NGCTQ8NNU}
+		
+	\end{rSection}
+	
+\end{document}

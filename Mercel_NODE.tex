@@ -1,0 +1,116 @@
+\documentclass{resume}
+\usepackage[left=0.4in,top=0.4in,right=0.4in,bottom=0.4in]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\hypersetup{hidelinks}
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\name{MERCEL VUBANGSI}
+\address{+1-641-233-1997 $\diamond$ Bear, DE}
+\address{\href{mailto:vmercel@outlook.fr}{vmercel@outlook.fr} $\diamond$ \href{https://www.linkedin.com/in/mercel-vubangsi-68109b23a}{linkedin.com/in/mercel-vubangsi-68109b23a}}
+
+\begin{document}
+	
+	%----------------------------------------------------------------------------------------
+	% SUMMARY
+	%----------------------------------------------------------------------------------------
+	\begin{rSection}{PROFESSIONAL SUMMARY}
+		Senior Software Engineer \textbf{specializing in Node.js \& data pipelines} with 10+ years building production systems that move, validate, and monitor large-scale structured data across \textbf{Healthcare, Government, and Education}. Expert in Node.js/TypeScript for migrations, schema validation, and API tooling; strong with JSON/CSV/XML handling, end-to-end QA, and structured logging/observability. Deep background in data engineering \& MLOps (Python ecosystem), cloud-native delivery (AWS/Azure/GCP), and CI/CD. Comfortable owning projects end-to-end, collaborating asynchronously, and documenting migration logic clearly. \textit{Familiar with sports-style metadata models (events, teams, stats) and domain-specific ontologies.}
+	\end{rSection}
+	
+	%----------------------------------------------------------------------------------------
+	% TECHNICAL SKILLS
+	%----------------------------------------------------------------------------------------
+	\begin{rSection}{TECHNICAL SKILLS}
+		\begin{tabular}{@{} >{\bfseries}p{3.9cm} @{\hspace{4ex}} p{13.6cm} @{}}
+			Programming & \textbf{Node.js (TypeScript/JavaScript)}, Python, Java, Scala, C++, MATLAB \\
+			Backend \& APIs & Express.js, NestJS, REST/GraphQL, OpenAPI/Swagger, AuthN/Z, rate limiting \\
+			Data Pipelines & Node streams/worker threads, Kafka, BullMQ/Redis, ETL/ELT, idempotent upserts \\
+			Formats \& Parsing & \textbf{JSON, CSV, XML, Parquet}; csv-parse, fast-csv, xml2js, fast-xml-parser \\
+			Validation & JSON Schema (Ajv), Zod, Joi; referential integrity checks; checksum/diff strategies \\
+			Testing \& QA & \textbf{Jest, Mocha, Chai, Supertest, Playwright}, Postman/Newman, contract tests \\
+			Logging/Obs & Pino/Winston, OpenTelemetry, Prometheus, Grafana, ELK; structured logs \& tracing \\
+			Datastores & PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, Snowflake, Vector DBs (FAISS) \\
+			Cloud \& DevOps & AWS (Lambda, ECS, S3), Azure, GCP (Vertex AI, BigQuery), Docker, Kubernetes, Terraform, CI/CD (GitHub Actions, Jenkins, GitLab) \\
+			ML/MLOps & MLflow, Kubeflow, TF Serving, SageMaker (model-adjacent pipelines/monitoring) \\
+		\end{tabular}
+	\end{rSection}
+	
+	%----------------------------------------------------------------------------------------
+	% EXPERIENCE
+	%----------------------------------------------------------------------------------------
+	\begin{rSection}{EXPERIENCE}
+		
+		\textbf{Senior MLOps Engineer / Backend (Node.js)} \hfill 07/2022 -- 08/2024 \\
+		\textit{AI and Robotics Institute, Nicosia, Cyprus} \hfill \textit{(Hybrid)} \\
+		\begin{itemize}[leftmargin=*, itemsep=-2pt]
+			\item \textbf{Healthcare:} Built \textbf{Node.js (TypeScript)} ingestion \& validation services for remote patient monitoring feeds; processed JSON/CSV device streams with Node pipelines and backpressure; implemented Ajv-based schema checks, referential integrity, and \textbf{audit-grade} logs (Pino + OTEL).
+			\item \textbf{Government:} Delivered secure data migration tools (Node CLI) that reconciled citizen identity records across PostgreSQL/MongoDB/S3; checksum/diff reports enabled accountable re-runs and minimized data drift into downstream systems.
+			\item \textbf{Education:} Developed Express/NestJS APIs and workers (BullMQ/Redis) to normalize enrollment/attendance datasets (CSV/XML$\rightarrow$JSON) and perform \textbf{idempotent upserts}; standardized contracts for analytics teams.
+			\item Authored a \textbf{QA automation harness} (Jest, Supertest, Postman/Newman) to validate completeness, schema conformance, and edge cases; integrated into GitHub Actions for gated releases.
+			\item Maintained domain mappings and runbooks; instrumented pipelines with Prometheus/Grafana to detect anomalies early and support \textbf{root-cause analysis}.
+			\item Operated services on AWS (ECS/Lambda, S3) via Terraform; collaborated with data engineering/ML to ensure migration outputs remained \textbf{production-ready} for model training.
+		\end{itemize}
+		
+		\textbf{Data Scientist / MLOps Specialist (Backend focus)} \hfill 03/2022 -- 07/2022 \\
+		\textit{North Prime Group, Nicosia, Cyprus} \hfill \textit{(Onsite)} \\
+		\begin{itemize}[leftmargin=*, itemsep=-2pt]
+			\item Built \textbf{Node.js ETL microservices} for \textbf{financial \& education} time-series feeds; ingested CSV/XML vendor drops, normalized to JSON, and loaded into MySQL/MongoDB with transactional upserts.
+			\item Implemented \textbf{contract tests} (Jest/Playwright) and Postman collections (Newman in CI) to verify \textbf{end-to-end} migration correctness on each deploy.
+			\item Introduced JSON Schema registries and linting (ESLint/Prettier) to enforce consistent data contracts and reduce runtime defects.
+		\end{itemize}
+		
+		\textbf{Machine Learning Engineer (Data Platforms)} \hfill 12/2019 -- 03/2022 \\
+		\textit{Advanced Analytics, Bamenda, Cameroon} \hfill \textit{(Onsite)} \\
+		\begin{itemize}[leftmargin=*, itemsep=-2pt]
+			\item Created Node-based \textbf{connectors \& migration jobs} to move regulated \textbf{healthcare \& education} datasets between providers and internal stores; used BullMQ for backfills/retries and Mocha/Chai for validation.
+			\item Built data quality dashboards (ELK/Grafana) with structured logs and OTEL traces to surface anomalies and accelerate \textbf{root-cause analysis}.
+			\item Integrated Node ETL steps with Spark pipelines and ML workflows on GCP/AWS; enforced \textbf{stable schemas} for downstream analytics and reporting.
+		\end{itemize}
+		
+		\textbf{Data Scientist / ML Engineer} \hfill 09/2013 -- 12/2019 \\
+		\textit{Quantum Systems Electronics and Signal Processing Lab, University of Dschang, Cameroon} \hfill \textit{(Hybrid)} \\
+		\begin{itemize}[leftmargin=*, itemsep=-2pt]
+			\item Prototyped ingestion scripts (\textbf{Node \& Python}) for \textbf{education \& research} datasets in JSON/CSV; implemented validation checks and automated preprocessing into MySQL/MongoDB.
+			\item Containerized workflows with Docker and added basic CI to ensure deterministic transformations and traceability for academic studies.
+		\end{itemize}
+		
+	\end{rSection}
+	
+	%----------------------------------------------------------------------------------------
+	% EDUCATION
+	%----------------------------------------------------------------------------------------
+	\begin{rSection}{EDUCATION}
+		\textbf{B.S. Physics} | University of Dschang, Dschang, Cameroon \hfill 2008 -- 2009 \\[-4pt]
+		\textbf{M.S. Computational Physics} | University of Dschang, Dschang, Cameroon \hfill 2009 -- 2013 \\[-4pt]
+		\textbf{Ph.D. Computational Physics} | University of Dschang, Dschang, Cameroon \hfill 2013 -- 2017 \\
+		\quad Thesis: ``Quantum Simulations for Large-Scale Dynamical Systems using HPC'' (Journal of Mathematical Physics) \\[-2pt]
+		\textbf{B.S. Software Engineering} | University of Bamenda, Bamenda, Cameroon \hfill 2018 -- 2020 \\[-2pt]
+		\textbf{M.S. Artificial Intelligence Engineering} | Near East University, Nicosia, Cyprus \hfill 2022 -- 2023 \\[-2pt]
+		\textbf{M.S. Computer Science} | Maharishi International University, Fairfield, IA, USA \hfill 2024 -- 2027 \\
+		\quad On-campus coursework completed; remaining courses in distance education (DE) mode
+	\end{rSection}
+	
+	%----------------------------------------------------------------------------------------
+	% PROJECTS
+	%----------------------------------------------------------------------------------------
+	\begin{rSection}{PROJECTS}
+		\begin{itemize}[leftmargin=*, itemsep=-2pt]
+			\item \textbf{Healthcare Data Validator (Node.js)}: TypeScript library (Ajv/Zod) for schema checks, referential integrity, and statistical sanity tests on RPM/claims feeds; emits audit logs (Pino) and OTEL traces.
+			\item \textbf{Education ETL \& Reconciliation (Node.js)}: CLI and workers (BullMQ) to migrate enrollment/attendance and assessment data (CSV/XML$\rightarrow$JSON); idempotent upserts, diff reports, and Newman-gated CI.
+			\item \textbf{Identity Data Migration Toolkit:} Secure reconciliation for government identity stores; checksum/diff reports and runbooks for accountable backfills (Node CLI + PostgreSQL/MongoDB).
+			\item \textbf{Vector Search Engine (ML-adjacent):} FAISS + MongoDB with Node-based ingestion; validated feature pipelines feeding downstream search and analytics.
+		\end{itemize}
+	\end{rSection}
+	
+	%----------------------------------------------------------------------------------------
+	% ACHIEVEMENTS
+	%----------------------------------------------------------------------------------------
+	\begin{rSection}{ACHIEVEMENTS}
+		\begin{itemize}[leftmargin=*, itemsep=-2pt]
+			\item Speaker, AI \& IoT Conference 2023: ``Scaling Transformer Models for Real-Time Applications.''
+			\item Best Paper Award, Quantum Electronics Symposium 2022: ``Quantum Signal Processing with Machine Learning.''
+		\end{itemize}
+	\end{rSection}
+	
+\end{document}
